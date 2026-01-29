@@ -1,0 +1,1122 @@
+@font-face {
+    font-family: 'marvel';
+    src: url(fonts/marvel-font/MarvelRegular-Dj83.ttf);
+}
+@font-face {
+    font-family: 'avengers';
+    src: url(fonts/avengeance-font/Avengeance-YolO.ttf);
+}
+@font-face {
+    font-family: 'WDX' ;
+    src: url(fonts/WDXLLubrifontTC-Regular.ttf);
+}
+body{
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(25, 25, 25);
+    padding: 10px 20px;
+    color: aliceblue;
+    border: 1px solid #6b6b6b;
+}
+.header-left, .header-right{
+    display: flex;
+    align-items: center;
+    padding-bottom: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    border-left: 1px gray solid;
+    border-right: 1px gray solid;
+    border-bottom: 1px gray solid;
+}
+.user-auth span{
+    margin: 0 5px;
+    font-weight: bold;
+    color: aliceblue;
+    cursor: pointer;
+    text-decoration: none;
+}
+.log-btn{
+    color: #1e90ff;
+    text-decoration: none;
+}
+.sign-btn {
+    color: aliceblue;
+    background-color: transparent;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0 0px;
+
+}
+.header-center{
+    text-align: center;
+    flex-grow: 1;
+}
+.logo {
+  font-family: 'marvel';
+  font-size: 60px;
+  color: white;
+  background: rgb(254, 53, 53);
+  padding: 2px ;
+  padding-top: 10px;
+  text-decoration: none;
+}
+.nav-links{
+    margin-top: 40px;
+    font-family: sans-serif;
+    border-top:1px solid gray;
+    margin: auto;
+    padding-top: 20px;
+}
+
+.nav-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 14px;
+}
+.nav-links a:hover{
+    color: lightgreen;
+    text-decoration: underline;
+    transition: 0.7s;
+}
+.marvel-UD{
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+    color: white;
+    text-decoration: none;
+}
+.marvel-UD .sub {
+    font-size: 12px;
+    font-weight: bold;
+}
+.searchI{
+    font-size: 20px;
+    color: aliceblue;
+    text-decoration: none;
+}
+.bsHd{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(32, 245, 32),rgb(16, 1, 1));
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 50px;
+    justify-content: right;
+    padding-left: 100px;
+    padding-bottom: 10px;
+    padding-top: 200px;
+}
+
+.bsHd span{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, green,black);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.ImgTxt{
+    justify-items: center;
+    align-items: center;
+    padding-right: 100px;
+}
+.ImgCen{
+    height: 300px;
+    width: 450px;
+    justify-content: left;
+    border-radius: 30px;
+    border-style:groove;
+}
+.container {
+    display: flex;
+    color: rgb(0, 0, 0);
+    justify-content: space-evenly;
+    background-color: white;
+    padding: auto;
+  }
+.container img{
+    height: 350px;
+    width: 350px;
+    border-radius: 250px;
+}
+  .AbText{
+    color: rgb(255, 255, 255);
+    font-style: italic;
+    font-size: 25px;
+    justify-content: right;
+    padding-left: 100px;
+    padding-bottom: 10px;
+    padding-top: 7px;
+}
+  .poster-gallery {
+      display: flex;
+      justify-content: space-evenly;
+      gap: 40px;
+      padding: 40px;
+      background-image: url(https://i.makeagif.com/media/6-02-2021/VE5OiO.gif);
+    }
+
+    .poster {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .poster img {
+      width: 200px;
+      height: auto;
+      border: 2px solid white;
+    }
+
+    .prjCap {
+        font-family: 'avengers';
+        font-weight: lighter;
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    .prjCap span {
+        font-family: 'WDX';
+        font-weight: lighter;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #6b6b6b;
+    }
+    .prjHead{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 2rem;
+        text-decoration: underline;
+        background-color: black;
+    }
+    .prjCap a{
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        color: skyblue;
+        text-decoration:none;
+    }
+    .prjCap a:hover{
+        display: flex;
+        color: red;
+        text-decoration: underline;
+        transition: 0.5s;
+    }
+.M-slogan{
+    font-size: 15px;
+    background-color: rgb(0, 0, 0);
+    margin: auto;
+    text-align: center;
+    text-decoration: underline;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.M-video{
+    object-fit: cover;
+    margin: auto;
+}
+.main-P1{
+    background-color: white;
+    color: black;
+    margin: auto;
+}
+.stan{
+    background-color: white;
+    color: black;
+    margin: auto;
+    text-align: center;
+    font-size: 25px;
+}
+.M-para{
+    text-align: center;
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.avng{
+    font-family: 'avengers';
+    padding-top: 10px;
+}
+footer{
+    background-color: rgb(51, 51, 51);
+    padding: 40px 20px 20px;
+    color: white;
+}
+.foot-con {
+    display: flex;
+    color: rgb(0, 0, 0);
+    justify-content: space-evenly;
+    padding: 50px;
+    align-items:center;
+    flex-wrap: wrap;
+}
+.footer-links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-left: 20px;
+}
+.column{
+    min-width: 150px;
+}
+.column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.column ul li {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #ccc;
+}
+.column a{
+    color: #ccc;
+    text-decoration: none;
+}
+.footer-bottom{
+    display: flex;
+    font-family: sans-serif;
+    margin: auto;
+    border-top: #707070 solid 1px;
+    padding-top: 50px;
+    font-size: 17px;
+    gap: 30px;
+}
+.footer-bottom a{
+    color: #888;
+    text-decoration: none;
+}
+.footer-bottom a:hover{
+    text-decoration: underline;
+}
+.mar-ud {
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* LOGIN/SIGN UP CSS */
+@font-face {
+    font-family: 'disney' ;
+    src: url(fonts/Waltograph/waltograph42.ttf);
+}
+.con-log{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con-log h2{
+    font-size: 30px;
+}
+.log-box{
+    color: black;
+    background-color: white;
+    text-align: left;
+    border-radius: 20px;
+    max-width: 400px;
+    padding: 50px 70px;
+}
+.disney{
+    font-family:'disney';
+    margin: 10px;
+    font-size: 15px;
+    text-align: left;
+}
+.email-input{
+    border-radius: 5px;
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgb(180, 180, 180);
+}
+.email-input::placeholder{
+    font-size: 15px;
+}
+.continue-btn{
+    padding: 15px 175px;
+    background-color: rgb(228, 1, 1);
+    color: white;
+    font-family: fantasy;
+    font-size: 15px;
+    border-radius: 30px;
+    margin-top: 30px;
+    letter-spacing: 2px;
+}
+.M-b1 p{
+    margin-top: auto;
+    color: #707070;
+}
+.M-b1 a{
+    text-decoration: none;
+}
+.M-b1 a:hover{
+    text-decoration: underline;
+    transition: 0.5s;
+}
+.M-b1 h4{
+    color: #4d4b4b;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+}
+
+
+/* MOVIES CSS*/
+
+.temp-movies{
+    height: 450px;
+    width: 1505px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+}
+.movie-con{
+    color: rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+}
+.headline-movies{
+    display: flex;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 3px;
+    text-align: center;
+    position: absolute;
+    top: 46%;
+    left: 46%;
+    font-size: 40px;
+}
+.headline-movie{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 3px;
+    text-align: center;
+    position: absolute;
+    top: 58%;
+    left: 30%;
+    font-size: 15px;
+}
+.top-movie-con{
+    position: absolute;
+    background-color: white;
+    color: rgb(0, 0, 0);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 3px;
+    text-align: center;
+    position: absolute;
+    top: 78%;
+    left: 7%;
+    font-size: 40px;
+    padding: 40px 50px;
+}
+.top-movies-gallery {
+      display: flex;
+      justify-content: space-evenly;
+      gap: 40px;
+      padding: 10px;
+    }
+
+    .top-movie-img {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-style: inherit;
+    }
+
+    .top-movie-img img {
+      width: 200px;
+      height: auto;
+      border: 2px solid white;
+      transition-property: width;
+      transition-duration: 0.5s;
+      transition-timing-function:ease;
+    }
+.top-movie-img img:hover {
+      width: 230px;
+    }
+
+
+    .prjCap {
+      font-family: 'WDX';
+      font-weight: lighter;
+      margin-top: 10px;
+      font-size: 18px;
+}
+.mar-disney{
+    height: 600px;
+    width: 1505px;
+}
+.mar-disney-txt{
+    display: flex;
+    font-family:'disney';
+    text-align: center;
+    position: absolute;
+    top: 160%;
+    left: 75%;
+    font-size: 65px;
+}
+.mar-disney-txt-2{
+    display: flex;
+    font-family: sans-serif;
+    text-align: center;
+    position: absolute;
+    top: 180%;
+    left: 67%;
+    font-size: 35px;
+}
+.mar-disney-txt-3{
+    display: flex;
+    font-family: sans-serif;
+    text-align: center;
+    position: absolute;
+    top: 200%;
+    left: 70%;
+    font-size: 15px;
+}
+.prjCap-2 {
+      font-family: 'WDX';
+      font-weight: lighter;
+      margin-top: 10px;
+      font-size: 18px;
+      color: black;
+    }
+.prjCap-2 span {
+      font-family: 'WDX';
+      font-weight: lighter;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #6b6b6b;
+}
+.prjCap-2:hover{
+    color: red;
+}
+.popup {
+    display: none;
+    position: fixed;
+    top: 15%;
+    left: 5%;
+    background-color: #121212;
+    color: white;
+    border: 1px solid red;
+    padding: 40px;
+    max-width: 400px;
+    z-index: 1000;
+    border-radius: 8px;
+    transition: 0.5s;
+    }
+.popup h2 {
+    margin-bottom: 50px;
+    color: #ffffff;
+    text-align: center;
+}
+
+    .popup a {
+      color: #1e90ff;
+      text-decoration: underline;
+    }
+    .close-btn {
+      background-color: #ed1d24;
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 4px;
+}
+.popup p {
+    align-items: center;
+    font-family: 'WDX';
+}
+.ca-btn{
+    background-color: rgb(252, 46, 46);
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    padding: 15px 40px;
+    border-radius: 40px 0px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.bottom-popup{
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+.pop-up-con{
+    display: flex;
+    justify-content: space-evenly;
+}
+.pop-up-con img {
+    justify-content: space-evenly;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 30px;
+}
+
+
+/*COMICS CSS*/
+
+.headline-movies-comics{
+    display: flex;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 3px;
+    text-align: center;
+    position: absolute;
+    top: 35%;
+    left: 35%;
+    font-size: 40px;
+    letter-spacing: 15px;
+}
+.headline-movies-comic{
+    display: flex;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 3px;
+    text-align: center;
+    position: absolute;
+    top: 48%;
+    left: 18%;
+    font-size: 18px;
+    letter-spacing: 5px;
+}
+.comic-con{
+    display: flex;
+    background-color: white;
+    margin: auto;
+    color: #121212;
+}
+.comic-title{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    padding-top: 30px;
+    padding-left: 55px;
+    text-align: left;
+    color:black ;
+}
+.top-movie-gallery-comic {
+      display: flex;
+      justify-content: space-evenly;
+      gap: 40px;
+      padding: 10px;
+      padding-top: 50px;
+      padding-left: 150px;
+    }
+
+    .top-movie-img {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-style: inherit;
+    }
+
+    .top-movie-img img {
+      width: 200px;
+      height: auto;
+      border: 2px solid rgb(255, 255, 255);
+    }
+
+    .prjCap-3 {
+      font-family: 'WDX';
+      font-weight: lighter;
+      margin-top: 10px;
+      font-size: 18px;
+}
+.prjCap-3:hover{
+    color: red;
+    cursor: pointer;
+}
+.prjCap-3 span {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #6b6b6b;
+}
+.load-btn{
+    background-color: rgb(252, 46, 46);
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    padding: 15px 40px;
+    border-radius: 40px 0px;
+    margin-top: 20px;
+    cursor: pointer;
+    margin-bottom: 50px;
+}
+.load-btn-2{
+    background-color: rgb(180, 179, 179);
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12px;
+    padding: 15px 30px;
+    border-radius: 0px 150px 100px ;
+    margin-top: 0px;
+    cursor: pointer;
+    margin-bottom: 50px;
+    margin-left: 1250px;
+}
+.ads{
+    color: #868585;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+
+/*GAMES CSS*/
+.bsHd{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(32, 245, 32),rgb(16, 1, 1));
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 50px;
+}
+
+.bsHd span{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, green,black);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.headline-comics{
+    display: flex;
+    letter-spacing: 4px;
+    text-align: center;
+    position: absolute;
+    top: 16%;
+    left: 16%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(0, 0, 0),rgb(206, 42, 42));
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 150px;
+}
+.headline-comic{
+    letter-spacing: 3px;
+    text-align: center;
+    position: absolute;
+    top: 58%;
+    left: 17%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(0, 0, 0),rgb(216, 44, 44));
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.top-game-img {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-style: inherit;
+}
+
+.top-game-img img {
+     width: 160px;
+     height: auto;
+     border: 2px solid rgb(255, 255, 255);
+     transition-property: width;
+     transition-duration: 0.5s;
+     transition-timing-function: ease;
+}
+.top-game-img img:hover {
+     width: 190px;
+}
+.prjCap-4 {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 15px;
+    align-items: flex-start;
+    color: #121212;
+}
+.prjCap-4:hover{
+    color: red;
+    cursor: pointer;
+}
+.prjCap-4 span {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #6b6b6b;
+}
+.top-game-news-img {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-style: inherit;
+    box-shadow: 0 16px 24px rgba(0, 0, 0, 0.25);
+}
+
+.top-game-news-img img {
+     width: 400px;
+     height: 220PX;
+     border: 2px solid rgb(255, 255, 255);
+}
+.con-pg-num{
+    margin-top: 20px;
+    text-align: center;
+    word-spacing: 15px;
+}
+.num-pg{
+    color: #121212;
+    font-size: 20px;
+    justify-content: center;
+    cursor: pointer;
+    font-family: 'WDX';
+}
+.num-pg:hover{
+    color: #ed1d24;
+}
+.num-pg-next{
+    color: #121212;
+    font-size: 15px;
+    justify-content: center;
+    cursor: pointer;
+    font-family: 'WDX';
+}
+.top-game-img-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-style: inherit;
+}
+
+.top-game-img-2 img {
+     width: 260px;
+     height: auto;
+     border: 2px solid rgb(255, 255, 255);
+     box-shadow: 0 16px 24px rgba(0, 0, 0, 0.5);
+     transition-property: width;
+     transition-duration: 0.5s;
+     transition-timing-function: ease;
+}
+.top-game-img-2 img:hover {
+     width: 290px;
+}
+.top-games-gallery {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 1px;
+    padding: 10px;
+}
+.load-btn-3{
+    background-color: rgb(252, 252, 252);
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    padding: 15px 40px;
+    border-radius: 40px 0px;
+    margin-top: 20px;
+    cursor: pointer;
+    margin-bottom: 50px;
+    border: #000000 solid 1px;
+}
+.load-btn-3:hover{
+    background-color: #a09e9e;
+}
+.marvel-ul-con{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: black;
+    color: white;
+}
+.marvel-ul-con img, .right-ul{
+    display: flex;
+    align-items: center;
+    padding-bottom: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    height: 400px;
+    width: 600px;
+}
+.mar-ul{
+    color: red;
+    position: absolute;
+    letter-spacing: 3px;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.mar-ul span{
+    color: white;
+    font-weight: bolder;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: normal;
+}
+.mar-ul p{
+    color: white;
+}
+
+/*TV - SHOWS*/
+.top-tv-show-con{
+    position: absolute;
+    background: linear-gradient(to left, rgb(131, 2, 2),rgb(121, 119, 119),black);
+    color: rgb(255, 255, 255);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 3px;
+    text-align: left;
+    position: absolute;
+    top: 78%;
+    left: 7%;
+    font-size: 40px;
+    padding: 32px 50px;
+}
+.top-tv-gallery {
+      display: flex;
+      justify-content: space-evenly;
+      gap: 40px;
+      padding: 10px;
+    }
+
+    .top-tv-img {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-style: inherit;
+    }
+    .top-tv-img :hover {
+      color: #1d54ed;
+      cursor: pointer;
+    }
+
+    .top-tv-img img {
+      width: 160px;
+      height: auto;
+      border: 2px solid white;
+      transition-property: width;
+      transition-duration: 0.5s;
+      transition-timing-function: ease;
+    }
+.top-tv-img img:hover {
+      width: 200px;
+    }
+
+    .prjCap-5 {
+      font-family: 'WDX';
+      font-weight: lighter;
+      margin-top: 10px;
+      font-size: 18px;
+      color: white;
+}
+.prjCap-5 span {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #6b6b6b;
+}
+.headline-tv-shows{
+    display: flex;
+    letter-spacing: 1px;
+    text-align: center;
+    position: absolute;
+    top: 16%;
+    left: 10%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(0, 0, 0),rgb(122, 122, 122));
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 150px;
+}
+.headline-tv-show{
+    letter-spacing: 3px;
+    text-align: center;
+    position: absolute;
+    top: 58%;
+    left: 11%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(0, 0, 0),rgb(198, 196, 196));
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.mar-disney-txt-tv{
+    display: flex;
+    font-family:'disney';
+    text-align: center;
+    position: absolute;
+    top: 149%;
+    left: 75%;
+    font-size: 65px;
+}
+.mar-disney-txt-tv-2{
+    display: flex;
+    font-family: sans-serif;
+    text-align: center;
+    position: absolute;
+    top: 170%;
+    left: 67%;
+    font-size: 35px;
+}
+.mar-disney-txt-tv-3{
+    display: flex;
+    font-family: sans-serif;
+    text-align: center;
+    position: absolute;
+    top: 190%;
+    left: 70%;
+    font-size: 15px;
+}
+.prjCap-tv-1 {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+}
+.prjCap-tv-1 span {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #6b6b6b;
+}
+.tv-title{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    padding-top: 30px;
+    padding-left: 55px;
+    text-align: left;
+    color:rgb(255, 249, 249) ;
+}
+.num-pg-2{
+    color: rgb(186, 186, 186);
+    font-size: 20px;
+    justify-content: center;
+    cursor: pointer;
+    font-family: 'WDX';
+}
+.num-pg-2:hover{
+    color: #ed1d24;
+}
+.num-pg-next-2{
+    color: rgb(186, 186, 186);
+    font-size: 15px;
+    justify-content: center;
+    cursor: pointer;
+    font-family: 'WDX';
+}
+.num-pg-next-2:hover{
+    color: #ff0000;
+}
+.prjCap-5 {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 15px;
+    align-items: center;
+    color: #ffffff;
+}
+.prjCap-5:hover{
+    color: blue;
+    cursor: pointer;
+}
+.prjCap-5 span {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #6b6b6b;
+}
+.tv-title{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    padding-top: 30px;
+    padding-left: 55px;
+    text-align: left;
+    color:rgb(255, 255, 255) ;
+}
+
+/*CHARACTER CSS*/
+
+.top-charcter-con{
+    background-color: rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 3px;
+    text-align: center;
+    font-size: 40px;
+    padding: 100px;
+}
+.top-character-gallery {
+      display: flex;
+      gap: 20px;
+      padding: auto;
+      justify-content: center;
+    }
+
+    .top-character-img {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-style: inherit;
+      background-color: #1f1e1e;
+      transition-property: background,color;
+      transition-duration: 0.5s;
+      transition-timing-function:(to top), ease;
+    }
+.top-character-img:hover {
+      background-color: #f43f3f;
+      color: rgb(255, 254, 254);
+    }
+
+    .top-character-img img {
+    background-color: rgb(51, 50, 50);
+    border-bottom: #f43f3f 6px solid ;
+    padding:5px ;
+      width: 180px;
+      height: auto;
+      transition-property: width,background,padding;
+      transition-duration: 0.5s;
+      transition-timing-function:ease;
+    }
+.top-character-img img:hover {
+      width: 195px;
+      background-color: rgb(255, 255, 255);
+      padding:1px ;
+    }
+.prjCap-6 {
+      font-family: 'WDX';
+      font-weight: lighter;
+      margin-top: 4px;
+      font-size: 18px;
+      text-align: left;
+}
+.prjCap-6:hover{
+    color: rgb(1, 1, 1);
+    cursor: pointer;
+}
+.prjCap-6 span {
+    font-family: 'WDX';
+    font-weight: lighter;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #ffffff;
+}
+.single-con{
+    background-color: #121212;
+}
+.headline-characters-shows{
+    display: flex;
+    letter-spacing: 1px;
+    text-align: center;
+    position: absolute;
+    top: 24%;
+    left: 24%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(0, 0, 0),rgb(1, 191, 243));
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 150px;
+}
+.headline-character-show{
+    letter-spacing: 5px;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: linear-gradient(to left, rgb(253, 3, 3),rgb(216, 213, 31));
+    -webkit-background-clip: text;
+    color: transparent;
+    
+}
